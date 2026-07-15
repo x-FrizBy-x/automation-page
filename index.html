@@ -82,7 +82,8 @@
   }
   .btn-primary { background: var(--forest); color: var(--paper); }
   .btn-primary:hover { background: var(--forest-deep); }
-  .btn-ghost { color: var(--forest); border: 1.5px solid var(--forest); margin-left: 14px; }
+  .btn-ghost { color: var(--forest); border: 1.5px solid var(--forest); }
+  .hero .btn-ghost { margin-left: 0; }
   .btn-ghost:hover { background: rgba(27,67,50,0.06); }
   @media (max-width: 500px) { .btn-ghost { display: block; margin: 14px 0 0 0; text-align: center; } }
 
@@ -215,6 +216,7 @@
   .email-line .email-label { font-family: 'Inter', sans-serif; font-weight: 400; font-size: 14px; color: var(--muted); display: block; margin-bottom: 4px; }
   .cta-section .email-line { color: var(--paper); border-color: rgba(238,242,237,0.4); }
   .cta-section .email-line .email-label { color: rgba(238,242,237,0.65); }
+  .hero .email-line { display: block; width: fit-content; margin-bottom: 18px; }
 </style>
 </head>
 <body>
@@ -311,7 +313,7 @@
   <div class="pricing-grid">
     <div class="price-card">
       <div class="tier-name">Starter</div>
-      <div class="price-amount">$497</div>
+      <div class="price-amount">$499</div>
       <ul class="price-features">
         <li>1 workflow build</li>
         <li>e.g. onboarding sequence</li>
